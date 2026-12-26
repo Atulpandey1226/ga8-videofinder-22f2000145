@@ -1,6 +1,6 @@
 # TDS Video Finder — find the lecture moment for a doubt
 
-DATA URL (call it $DATA): https://atulpandey1226.github.io/ga8-videofinder-22f2000145/
+DATA URL (call it $DATA): https://cdn.jsdelivr.net/gh/Atulpandey1226/ga8-videofinder-22f2000145@master/
 
 You must find YouTube links (with timestamps) in TDS lecture videos that discuss the topic in the doubt. Work only with bash + curl. Finish with ONLY a JSON reply.
 
@@ -8,7 +8,7 @@ You must find YouTube links (with timestamps) in TDS lecture videos that discuss
 
 ```bash
 mkdir -p /tmp/vf
-curl -sL https://atulpandey1226.github.io/ga8-videofinder-22f2000145/corpus.tsv.gz | gzip -d > /tmp/vf/c.tsv
+curl -sL https://cdn.jsdelivr.net/gh/Atulpandey1226/ga8-videofinder-22f2000145@master/corpus.tsv.gz | gzip -d > /tmp/vf/c.tsv
 wc -l /tmp/vf/c.tsv
 ```
 
